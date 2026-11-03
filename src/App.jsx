@@ -4,6 +4,7 @@ import Layout from "./shared/Layout/Layout";
 import Home from "./modules/Home/Home"
 import Essen from "./modules/Essen/Essen"
 import Farben from "./modules/Farben/Farben"
+import Pizza from "./modules/Pizza/Pizza"
 function App() {
   return (
     <Routes>
@@ -11,6 +12,7 @@ function App() {
                 <Route path="/" element={<Home />} />
                 <Route path="/essen" element={<Essen />} />
                 <Route path="/farben" element={<Farben />} />
+                <Route path="/pizza" element={<Pizza />} />
 
       </Route>
     </Routes>
