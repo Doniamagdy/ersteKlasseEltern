@@ -5,6 +5,7 @@ import Home from "./modules/Home/Home"
 import Essen from "./modules/Essen/Essen"
 import Farben from "./modules/Farben/Farben"
 import Pizza from "./modules/Pizza/Pizza"
+import Zahlen from "./modules/Zahlen/Zahlen"
 function App() {
   return (
     <Routes>
@@ -13,6 +14,7 @@ function App() {
                 <Route path="/essen" element={<Essen />} />
                 <Route path="/farben" element={<Farben />} />
                 <Route path="/pizza" element={<Pizza />} />
+                <Route path="/zahlen" element={<Zahlen />} />
 
       </Route>
     </Routes>

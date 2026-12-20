@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import {  ArrowUpRight, IceCreamCone , Palette , Pizza} from "lucide-react";
+import {  ArrowUpRight, IceCreamCone , Palette , Pizza , Numbers} from "lucide-react";
 import "./Home.css";
 
 const lessons = [
@@ -23,6 +23,13 @@ const lessons = [
     description: "Lerne neue Wörter in dieser Deutschlektion.",
     icon: Pizza,
     number: "03",
+  },
+    {
+    slug: "zahlen",
+    title: "Die Zahlen",
+    description: "Lerne neue Wörter in dieser Deutschlektion.",
+    icon: Numbers,
+    number: "04",
   },
  
 ];
