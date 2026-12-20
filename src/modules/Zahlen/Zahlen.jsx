@@ -74,7 +74,7 @@ function NumberCard({ item }) {
 
         <button
           onClick={() =>
-            speakGerman(`${item.word}. Die Zahl ist ${item.word}.`)
+            speakGerman(`${item.word}.`)
           }
           className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#ff9000] px-3 py-3 text-sm font-bold text-white transition hover:bg-[#ed7900] active:scale-95"
         >
